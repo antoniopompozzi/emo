@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-30",
+  "concept": "A vast, roiling crowd of silhouettes pressing forward from darkness into harsh floodlight, their forms fragmented and pixelated, some falling or tumbling at the edges. Blood-red and charcoal tones dominate. In the background, faint architectural shapes suggest collapsing buildings or barriers. The composition is claustrophobic and chaotic, with no clear horizon or escape route. Style: gritty, dystopian digital art with heavy posterization and bold shadow.",
+  "explanation": "Today's news reads as a cascade of instability: authoritarian consolidation in Spain, proxy conflicts escalating (Yemen, Korea-China), criminal systems enriching despite sanctions, mass displacement crises, violence erupting even at moments of joy, and legal reckoning arriving too slowly. The image captures the overwhelming sense of crowds in crisis—migrants, protesters, witnesses—swept up in forces beyond their control. It's less about any single story than the collective dread running through them all.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": false,
+  "headlines": [
+    {
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
