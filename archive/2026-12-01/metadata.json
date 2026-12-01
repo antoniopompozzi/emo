@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-01",
+  "concept": "A stark, monumental doorway or gate standing alone in an empty architectural void, rendered in bold geometric shapes and high contrast. The doorway is partially open, revealing only darkness within. Surround it with fragmented, angular forms suggesting fractured spaces and divided territories. Use severe, cold tones—steel blues, deep grays, with occasional blood-red accents. The composition should feel claustrophobic despite the emptiness, with heavy shadows and sharp edges dominating. Style: brutalist, digital, like a cut-paper collage.",
+  "explanation": "Today's headlines cluster around thresholds—legal, political, and human. Executions delayed, borders shut, families separated, governments collapsing and reforming, violence at multiple scales from domestic crime to state-level atrocities. The news feels like standing at multiple doorways simultaneously, unable to pass through any cleanly. The monumental gate captures both the weight of legal/political decision-making and the human paralysis it creates. Darkness beyond suggests uncertainty about what comes next.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": false,
+  "headlines": [
+    {
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What Spain's election means for Europe",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Greens become official opposition in Australian state for first time",
+      "summary": "The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
