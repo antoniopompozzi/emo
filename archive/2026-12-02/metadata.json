@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "concept": "A vast, fractured mirror reflecting fragmented scenes simultaneously—on one side a courtroom with pointing fingers, on another burning buildings, a sinking boat, prison bars, a toppling bridge, and scattered currency. The mirror is cracking down the center, pieces falling away into shadow. Dark, dystopian atmosphere with sharp angular shards of light cutting through smoke and darkness. Style: stark contemporary digital art with heavy chiaroscuro contrast.",
+  "explanation": "Today's headlines reveal a world where accountability fragments against denial, violence spreads unchecked, systems fail the vulnerable, and truth itself becomes contested territory. From Huang's testimony to Duterte's dismissal of death squads to the UN's accusations of war crimes being rejected as 'biased'—there is a pervasive pattern of fractured accountability. Meanwhile, migrants drown, churches burn, the displaced are abandoned, and infrastructure collapses. The broken mirror captures how each crisis reflects all the others, yet institutions struggle to hold them together.",
+  "emotion": "anger",
+  "emotion_color": "#e04232",
+  "emotion_base_color": "#c0392b",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+      "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Modi government's bills to expand parliament clear first hurdle",
+      "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "French mother sentenced to 16 years for role as IS propagandist",
+      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
