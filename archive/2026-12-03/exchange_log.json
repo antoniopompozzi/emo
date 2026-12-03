@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 0,
+      "timestamp": "2026-12-03T06:04:07.516544+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Rubio warns Ukraine war risks spreading into other countries: The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.\n- German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say: Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".\n- South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town: Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.\n- US considering new Arctic strategy that would push allies to ramp up security spending: It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.\n- Confusion as hundreds feared dead in boat incident off Mauritania: The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.\n- Chile judge frees French athletes held after posing at off-bounds geoglyph: Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.\n- Trump condemns decision to strip John Wayne's name from California airport: The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.\n- North Korea and China pledged closer ties in Kim's first state visit: Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.\n- US Supreme Court divided over bans on assault-style rifles used in many mass shootings: The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.\n- Paraguay's ex-first lady charged with money laundering after Ueno bank collapse: Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.\n- Two children and police officer killed by man in New Jersey: The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.\n- EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea: Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "response": "```json\n{\n  \"concept\": \"A vast map or globe viewed from above, with multiple red fracture lines spreading outward from various epicenters like cracks in glass or ice. Dark storm clouds gathering at the periphery. Cold, clinical color palette of grays and reds. The cracks pulse with an ominous glow. Composition emphasizes fragmentation and contagion spreading across borders. Style: digital, geometric, overhead perspective.\",\n  \"explanation\": \"Today's headlines reveal a world fracturing simultaneously at multiple points—military escalation spreading beyond Ukraine, security tensions mounting in the Arctic, geopolitical alliances shifting, and domestic crises multiplying from mass casualties to financial collapse. The recurring theme is contagion: spillover risks, spreading instability, and cascading consequences. Rather than depicting any single tragedy, this image captures the meta-moment of global fragmentation itself, the sense that instability in one region threatens to trigger instability elsewhere.\",\n  \"emotion\": \"fear\"\n}\n```",
+      "timestamp": "2026-12-03T06:04:10.822369+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A vast map or globe viewed from above, with multiple red fracture lines spreading outward from various epicenters like cracks in glass or ice. Dark storm clouds gathering at the periphery. Cold, clinical color palette of grays and reds. The cracks pulse with an ominous glow. Composition emphasizes fragmentation and contagion spreading across borders. Style: digital, geometric, overhead perspective.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-03T06:04:12.517345+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A vast map or globe viewed from above, with multiple red fracture lines spreading outward from various epicenters like cracks in glass or ice. Dark storm clouds gathering at the periphery. Cold, clinical color palette of grays and reds. The cracks pulse with an ominous glow. Composition emphasizes fragmentation and contagion spreading across borders. Style: digital, geometric, overhead perspective.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-03T06:04:23.677984+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A vast map or globe viewed from above, with multiple red fracture lines spreading outward from various epicenters like cracks in glass or ice. Dark storm clouds gathering at the periphery. Cold, clinical color palette of grays and reds. The cracks pulse with an ominous glow. Composition emphasizes fragmentation and contagion spreading across borders. Style: digital, geometric, overhead perspective.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-03T06:04:43.851014+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A vast map or globe viewed from above, with multiple red fracture lines spreading outward from various epicenters like cracks in glass or ice. Dark storm clouds gathering at the periphery. Cold, clinical color palette of grays and reds. The cracks pulse with an ominous glow. Composition emphasizes fragmentation and contagion spreading across borders. Style: digital, geometric, overhead perspective.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-03T06:05:14.524821+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-03T06:05:14.524837+00:00"
+    }
+  ]
+}
