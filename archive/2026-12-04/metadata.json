@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-04",
+  "concept": "A fragmented mirror shattered into unequal pieces, each shard reflecting a different distorted image: a silicon chip, a money stack, a shopping cart, a drone, a robot's face, a crowd. The shards are arranged chaotically, some bleeding into darkness at the edges. The overall composition feels destabilized, as if the mirror just cracked. Rendered in a stark, high-contrast style with sharp geometric breaks. Cool grays and steely blues dominate, with splashes of blood-red in the fractured seams.",
+  "explanation": "Today's headlines reveal a world fracturing along multiple fault lines simultaneously—geopolitical tensions (China chip smuggling, Venezuela, Syria, Kyiv), institutional decay (judicial failures in Hong Kong and Australia, climate policy backsliding), technological anxiety (AI regulation, robot relationships), and concentrated inequality (record billionaire wealth amid consumer deception). Rather than depicting any single crisis, the shattered mirror suggests a loss of coherence and shared reality across global systems, each fragment showing a different breakdown.",
+  "emotion": "anger",
+  "emotion_color": "#e04232",
+  "emotion_base_color": "#c0392b",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Number of billionaires hits record high, banking giant says",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "China seeks to regulate relationships between humans and robots",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
