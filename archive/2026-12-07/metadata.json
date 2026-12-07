@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "concept": "A fragmented mirror shattered into dozens of unequal geometric shards, each reflecting a different turbulent scene—political power shifts, financial circuits, violence, displacement, disease spreading through networks. The shards are misaligned and overlapping, some glowing with cold light, others dark. The overall composition shows order breaking apart. Dark tones with sickly greens and cold blues emerging from black. Cubist, angular, deliberate destruction.",
+  "explanation": "Today's news reads as a cascade of fractures: political succession struggles in Israel, economic competition intensifying globally, violence erupting across multiple continents (Ukraine, Nigeria, Congo), accidental military casualties, and systemic constraints on freedom (Iran's conditional rights). No single story dominates; instead, the day feels like a world losing coherence. The shattered mirror reflects how interconnected crises—conflict, disease, displacement, power vacuums, hybrid threats—splinter what once seemed stable.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'Russia hates the UK', Zelensky warns during UK visit",
+      "summary": "Ukraine's president said Russia will increase its hybrid attacks on the UK, especially its financial centre - London.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Gambian president wins third term in tight election",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
