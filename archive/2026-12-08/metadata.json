@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "concept": "A grand staircase viewed from above, with multiple figures on different steps ascending and descending simultaneously, some reaching for railings that crumble mid-grasp, others colliding or passing each other, the architecture itself fractured with gaps between sections, painted in stark architectural brutalism with dramatic shadows, suggesting precarious movement and uncertain direction rather than chaos—geometric, blocky, compositionally clean but emotionally turbulent, dominated by grays and deep blues with flashes of copper or rust",
+  "explanation": "Today's headlines pivot between structural instability and moral erosion: a government on the verge of collapse and reshuffling (Eisenkot and Netanyahu), corporate integrity failures (Nvidia's weaknesses), and systemic breakdowns in institutions we trust (prison security, subway safety, government fund misuse, online predation platforms). Rather than depicting specific events, this abstraction captures the shared thread—societies and organizations where the scaffolding holding them together is visibly failing, where people are climbing toward uncertain outcomes on unstable ground.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Former South African football star found murdered in Johannesburg",
+      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "One of last WW2 Navajo Code Talkers dies",
+      "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
