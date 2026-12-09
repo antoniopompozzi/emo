@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "concept": "A vast hourglass tilted mid-fall, its sand mid-pour in both directions simultaneously. The grains are rendered as interlocking gears, circuit board patterns, and military hardware. The upper chamber glows with fragmented geometric shapes suggesting fractured worlds—political maps splitting, technological symbols splintering. The lower chamber is darker, catching some light. The background is a featureless void suggesting cosmic indifference. Bold black silhouettes against amber and deep blue tones. Art Deco meets industrial brutalism. High contrast, clean lines, blocky composition.",
+  "explanation": "Today's headlines cascade across multiple systemic crises—AI safety warnings ignored, far-right political ascendance repeating history, military unreadiness amid conflict, economic instability, and geopolitical fracture. The unifying thread is not a single disaster but the collapse of temporal safety nets: the future is arriving faster than institutions can respond. The hourglass as double-flow captures time running out in opposite directions simultaneously—urgent but perceived as not urgent enough. Frank Miller's death adds a memento mori to the day's pattern of urgency being dismissed.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
