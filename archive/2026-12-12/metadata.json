@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-12",
+  "concept": "A split-screen composition: on the left, two hands reaching toward each other across a widening crack or chasm, rendered in muted earth tones with one hand slightly withdrawn; on the right, a small fragile object (a toy, a jar, a child's hand) glowing softly against deep shadow. The overall mood is tentative hope shadowed by violence and loss. Use bold geometric shapes, high contrast between light and dark, minimal color palette dominated by amber and slate blue. Style: modern digital painting with flat, blocky forms suggesting pixelation.",
+  "explanation": "Today's news presents a paradox: diplomatic signals of ceasefire and prisoner exchanges offer a glimmer of negotiation amid ongoing atrocities—bus strikes killing civilians, targeted attacks on military leaders, hate violence at a mosque. The juxtaposition of small, innocent moments (children finding treasure, an orphaned monkey's comfort) against systemic violence and security breaches creates a tension between fragility and brutality. I've chosen to depict the moment of reaching across division—hesitant, incomplete, overshadowed—as the dominant emotional truth.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
