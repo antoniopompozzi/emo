@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "concept": "A massive concrete factory wall fractured and collapsing outward in an explosive moment, with jagged shards flying through dark smoke and dust. The wall is mid-destruction, pieces tumbling through space against a gray industrial sky. The composition is dynamic and violent, centered on the moment of rupture, rendered in bold angular forms and heavy shadow. The overall mood is catastrophic and irreversible. Style: industrial architectural destruction, high contrast, explosive energy frozen in a single frame.",
+  "explanation": "The Serbia explosives factory blast dominates today's headlines with devastating human toll—11 dead, over 1,700 injured, three days of national mourning declared. The scale of destruction, the cascade of detonations recorded by seismologists, and survivors' accounts of screams and homes shaking speak to sudden, structural collapse. While other stories touch on loss (the slain chef), economic despair (graduates jobless), and political fragmentation, nothing rivals the visceral catastrophe of an industrial explosion that fundamentally altered an entire region in 15 minutes.",
+  "emotion": "sadness",
+  "emotion_color": "#3d7acc",
+  "emotion_base_color": "#2e5c9a",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
