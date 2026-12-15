@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 3,
+      "timestamp": "2026-12-15T01:23:23.718487+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now': Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.\n- China earthquake kills 61 as rescuers search for survivors in freezing weather: Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.\n- Israel's new cabinet approves inquiry into 7 October 2023 attack: It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.\n- In the absence of answers, rumours swirl over deadly Serbian explosion: Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.\n- Russia confirms Christmas and New Year ceasefires in Ukraine: If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.\n- Race to find survivors as dozens feared trapped in India coal mine: More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.\n- Billionaire Warren Buffett leaves millions for longtime employees: The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.\n- Nigeria is world's second-deadliest conflict nation after Ukraine - report: Violence has also raised concerns ahead of the January 2027 presidential election.\n- Satellite images reveal scale of Serbia blast damage: More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.\n- Teenager pleads not guilty to murder of chef in New York subway attack: Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.\n- Japanese choose 'storm' as nation's word of the year: \"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.\n- At least 13 killed in armed attack in Colombia, president says: No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "response": "```json\n{\n  \"concept\": \"A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.\",\n  \"explanation\": \"Today's headlines are dominated by disasters—earthquakes, mining explosions, factory blasts—alongside geopolitical denials and ongoing violence. Rather than depicting any single event, this image captures the pervading sense of people trapped, buried, or helpless amid forces beyond their control. The reaching figures suggest futility and collective powerlessness in the face of sudden, massive loss. It's a visual metaphor for a day when the world feels fractured and rescue efforts race against time and circumstance.\",\n  \"emotion\": \"sadness\"\n}\n```",
+      "timestamp": "2026-12-15T01:23:26.816512+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-15T01:23:28.381875+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-15T01:23:38.906371+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-15T01:23:59.841527+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-15T01:24:30.018381+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-15T01:24:30.018397+00:00"
+    }
+  ]
+}

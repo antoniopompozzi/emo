@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-15",
+  "concept": "A vast underground cavern collapsing inward, with jagged rock fragments suspended mid-fall against a dark void. Above ground, multiple small figures stand helpless at the rim, reaching downward. The composition uses stark contrasts between solid stone and emptiness, rendered in heavy chiaroscuro with bold angular shapes. The mood is desperate and suffocating, like witnessing catastrophe from outside while unable to intervene. Style: expressionist, monumental, grave.",
+  "explanation": "Today's headlines are dominated by disasters—earthquakes, mining explosions, factory blasts—alongside geopolitical denials and ongoing violence. Rather than depicting any single event, this image captures the pervading sense of people trapped, buried, or helpless amid forces beyond their control. The reaching figures suggest futility and collective powerlessness in the face of sudden, massive loss. It's a visual metaphor for a day when the world feels fractured and rescue efforts race against time and circumstance.",
+  "emotion": "sadness",
+  "emotion_color": "#3d7acc",
+  "emotion_base_color": "#2e5c9a",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
+      "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
