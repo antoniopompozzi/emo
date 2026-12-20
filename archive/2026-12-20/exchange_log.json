@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 2,
+      "timestamp": "2026-12-20T06:04:16.640213+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Dozens injured as Israel anti-government protests turn violent: Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.\n- Serbia seeks international help to investigate factory explosion: Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.\n- Australia's Home Affairs department hit in latest wave of cyber-attacks: A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.\n- Vance calls out hecklers as he's booed at conservative conference: The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.\n- Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel: The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.\n- Romania accuses Russia of attacking three cargo ships in Nato country's waters: Concern has been growing across Europe over Russian moves against countries backing Ukraine.\n- Ukraine says it has identified suspect in Kyiv car bomb that killed senior general: Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.\n- Anglo American copper mine in Chile ordered to suspend operations after spill: Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.\n- US says thousands of Somali refugees could be deported: The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.\n- First Lady Melania Trump calls Republican's Epstein allegations 'lies': Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.\n- Sydney to host William's environmental Earthshot Prize in 2027: The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".\n- Watch: Why thousands of protesters have taken to streets of Tel Aviv: Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "response": "```json\n{\"concept\": \"A fractured mirror or shattered glass surface reflecting fragmented images of protest crowds, industrial smoke, digital code cascading like rain, weapons silhouettes, and tangled red thread or wire, all viewed through a kaleidoscope of broken panes. The composition is chaotic but symmetrical, with sharp angular lines dominating. High contrast, stark blacks and deep reds against pale backgrounds. Style: digital collage with an almost cubist fragmentation.\", \"explanation\": \"Today's headlines paint a portrait of systemic breakdown across multiple domains—political fracturing (protests in Israel and the US), infrastructural violence (factory explosion, cyber-attacks, environmental spill), and international aggression (Russian attacks, weapons shipments, terrorism investigations). Rather than depicting any single event, this fragmented mirror metaphor captures the sense of a world being reflected back as broken pieces that no longer align. The shattered perspective conveys how interconnected crises splinter our view of reality itself.\", \"emotion\": \"fear\"}\n```",
+      "timestamp": "2026-12-20T06:04:19.980819+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A fractured mirror or shattered glass surface reflecting fragmented images of protest crowds, industrial smoke, digital code cascading like rain, weapons silhouettes, and tangled red thread or wire, all viewed through a kaleidoscope of broken panes. The composition is chaotic but symmetrical, with sharp angular lines dominating. High contrast, stark blacks and deep reds against pale backgrounds. Style: digital collage with an almost cubist fragmentation.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-20T06:04:21.301786+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A fractured mirror or shattered glass surface reflecting fragmented images of protest crowds, industrial smoke, digital code cascading like rain, weapons silhouettes, and tangled red thread or wire, all viewed through a kaleidoscope of broken panes. The composition is chaotic but symmetrical, with sharp angular lines dominating. High contrast, stark blacks and deep reds against pale backgrounds. Style: digital collage with an almost cubist fragmentation.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-20T06:04:32.470975+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A fractured mirror or shattered glass surface reflecting fragmented images of protest crowds, industrial smoke, digital code cascading like rain, weapons silhouettes, and tangled red thread or wire, all viewed through a kaleidoscope of broken panes. The composition is chaotic but symmetrical, with sharp angular lines dominating. High contrast, stark blacks and deep reds against pale backgrounds. Style: digital collage with an almost cubist fragmentation.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-20T06:04:52.572428+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A fractured mirror or shattered glass surface reflecting fragmented images of protest crowds, industrial smoke, digital code cascading like rain, weapons silhouettes, and tangled red thread or wire, all viewed through a kaleidoscope of broken panes. The composition is chaotic but symmetrical, with sharp angular lines dominating. High contrast, stark blacks and deep reds against pale backgrounds. Style: digital collage with an almost cubist fragmentation.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-20T06:05:22.678699+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-20T06:05:22.678717+00:00"
+    }
+  ]
+}
