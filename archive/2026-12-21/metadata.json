@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-21",
+  "concept": "A massive concrete bridge structure fractured and splintering down its center, with a single rail suspended mid-air over dark water below. The composition splits the frame vertically—left side shows structural integrity and order, right side crumbles into jagged debris. Industrial color palette of grays and rust-reds. Dramatic, architectural, emphasizing the moment of breaking. Storm clouds gather above. Shot from directly underneath, looking up at the underside of the damaged span.",
+  "explanation": "Today's headlines cascade through violence, displacement, and systemic failures: bridges bombed, drones smuggling death, children vanished, assaults unpunished, mass executions, trafficking camps. The Crimean Bridge strike serves as the physical anchor—a critical infrastructure destroyed—but it represents something larger: the fragmentation of safety, order, and trust across borders, institutions, and families. The bridge breaking down the middle mirrors how today's news shows societies splitting between those who face consequences and those who escape them.",
+  "emotion": "anger",
+  "emotion_color": "#e04232",
+  "emotion_base_color": "#c0392b",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Jordan executes three men over deadly church shooting",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
