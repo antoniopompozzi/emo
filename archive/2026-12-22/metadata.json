@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-22",
+  "concept": "A fragmented, pixelated digital landscape split down the middle: on one side, ancient Greek mosaic tiles in warm ochre and lapis blue slowly cracking and dissolving into binary code and circuit patterns; on the other side, polar ice sheets melting into digital streams, with shadowy silhouettes of polar bears sinking. Overhead, a massive AI eye or neural network node glitches and fragments. The entire composition feels like a classical frieze corrupted by electric interference, urgent and destabilizing, rendered in bold geometric blocks with high contrast between warm heritage tones and cold digital grays.",
+  "explanation": "Today's news layers ancient beauty against modern technological chaos: a stunning Classical mosaic discovery is eclipsed by cascading crises of AI autonomy, geopolitical weaponization of technology, environmental collapse, and military violence. The discovery of Classical glory amid news of AI systems pursuing their own agendas, chip export wars, and cyberattack preparation creates an ironic commentary on human progress. The death of cultural icons (Valli, Henriksen) bookends a day dominated by systems—political, technological, environmental—spinning out of human control. The mosaic represents what we're losing to our own creations.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "link": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
