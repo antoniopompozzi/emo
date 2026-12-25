@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-25",
+  "concept": "A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.",
+  "explanation": "Today's news presents a paradox of seasonal hope versus persistent global turmoil. A Christmas ceasefire in Ukraine offers a rare breath, yet soldiers remain combat-ready and violence erupts elsewhere—Pakistan, Bangladesh, South Africa. Storms disrupt travel and infrastructure, while cyberattacks threaten basic security. The image captures this unstable equilibrium: the candle represents the fragile Christmas peace, the storms embody ongoing crises, and the connecting thread suggests a peace that could snap at any moment. Even NASA's festive 'Christmas Tree' cluster feels like bitter irony amid bloodshed.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}

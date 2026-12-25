@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 6,
+      "timestamp": "2026-12-25T06:04:04.153064+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds: The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.\n- 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins: Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.\n- Christmas Eve storms bring flight chaos and flood warnings to US: Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.\n- At least 19 people killed in suicide bombing at Pakistan funeral: Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.\n- Demand for cash jumps in Canada after cyber-attack warning: Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.\n- Belgium's king uses Christmas message to call for end to political crisis: King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.\n- Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station: Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.\n- As Bangladesh's ousted leader says she'll return any minute, people fear violence: Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.\n- Sale of Meta smart glasses banned in Netherlands: Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.\n- Nasa shares image of 'Christmas Tree' star cluster on holiday eve: The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.\n- Australian mainland set for first white Christmas in 20 years: Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.\n- Prominent Zimbabwean anti-sanctions activist shot dead in South Africa: The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "response": "```json\n{\n  \"concept\": \"A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.\",\n  \"explanation\": \"Today's news presents a paradox of seasonal hope versus persistent global turmoil. A Christmas ceasefire in Ukraine offers a rare breath, yet soldiers remain combat-ready and violence erupts elsewhere—Pakistan, Bangladesh, South Africa. Storms disrupt travel and infrastructure, while cyberattacks threaten basic security. The image captures this unstable equilibrium: the candle represents the fragile Christmas peace, the storms embody ongoing crises, and the connecting thread suggests a peace that could snap at any moment. Even NASA's festive 'Christmas Tree' cluster feels like bitter irony amid bloodshed.\",\n  \"emotion\": \"fear\"\n}\n```",
+      "timestamp": "2026-12-25T06:04:07.981861+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-25T06:04:09.290616+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-25T06:04:20.330845+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-25T06:04:40.767520+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A split composition: on the left, a flickering candle flame struggling against wind, rendered in warm amber and deep shadow; on the right, storm clouds rupturing with jagged lightning bolts and scattered debris. In the center, a thin white ribbon or thread—fragile, almost translucent—holding the two halves together. Medieval chiaroscuro style with dramatic contrasts, heavy use of blacks and golds. The overall mood is tense truce: momentary peace held by gossamer-thin agreements while chaos presses from all sides.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-25T06:05:11.144621+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-25T06:05:11.144637+00:00"
+    }
+  ]
+}
