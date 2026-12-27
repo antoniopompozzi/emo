@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 12,
+      "timestamp": "2026-12-27T06:04:30.360651+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Hezbollah's top military commander killed in Israeli air strike: It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\n- Scores injured as Pro-Netanyahu protesters clash with Israeli police: Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.\n- Finland accuses Russia of new airspace violation, days after shooting down suspected missile: Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.\n- Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC: The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.\n- Beirut suspends all flights as protests block roads again after Christmas pause: Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.\n- People killed in crush at Cameroon stadium before Tiakola concert: A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.\n- Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return: Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.\n- Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria: The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.\n- Boko Haram kills 56 Chad soldiers near Niger border, army says: The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.\n- Love Is Blind South Africa fuels debate over paying bride prices: While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.\n- Bruce Willis' wife calls for US dementia registry: Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.\n- Al Jazeera network banned from operating in Pakistan: The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "response": "```json\n{\"concept\": \"A dark, turbulent composition of intersecting angular shards and fragments in shades of red and black, like broken glass or fractured walls, with figures caught mid-motion between the jagged pieces. Some silhouettes appear to be falling or being pushed. Heavy, oppressive atmosphere with sharp contrasts and no soft edges. Style: expressionist, almost cubist violence. Dominant sense of collision and rupture throughout the frame.\", \"explanation\": \"Today's news is dominated by cascading violence and loss across multiple continents: targeted assassinations, military strikes, crowd crushes, militant attacks, and police clashes. The headlines reveal not isolated incidents but a world in acute systemic breakdown—military, humanitarian, and institutional simultaneously. The fragmentation and collisions in this image reflect the fracturing of stability, security, and human dignity across the day's stories.\", \"emotion\": \"fear\"}\n```",
+      "timestamp": "2026-12-27T06:04:33.476155+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A dark, turbulent composition of intersecting angular shards and fragments in shades of red and black, like broken glass or fractured walls, with figures caught mid-motion between the jagged pieces. Some silhouettes appear to be falling or being pushed. Heavy, oppressive atmosphere with sharp contrasts and no soft edges. Style: expressionist, almost cubist violence. Dominant sense of collision and rupture throughout the frame.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-27T06:04:34.861668+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A dark, turbulent composition of intersecting angular shards and fragments in shades of red and black, like broken glass or fractured walls, with figures caught mid-motion between the jagged pieces. Some silhouettes appear to be falling or being pushed. Heavy, oppressive atmosphere with sharp contrasts and no soft edges. Style: expressionist, almost cubist violence. Dominant sense of collision and rupture throughout the frame.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-27T06:04:45.039861+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A dark, turbulent composition of intersecting angular shards and fragments in shades of red and black, like broken glass or fractured walls, with figures caught mid-motion between the jagged pieces. Some silhouettes appear to be falling or being pushed. Heavy, oppressive atmosphere with sharp contrasts and no soft edges. Style: expressionist, almost cubist violence. Dominant sense of collision and rupture throughout the frame.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-27T06:05:06.179438+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A dark, turbulent composition of intersecting angular shards and fragments in shades of red and black, like broken glass or fractured walls, with figures caught mid-motion between the jagged pieces. Some silhouettes appear to be falling or being pushed. Heavy, oppressive atmosphere with sharp contrasts and no soft edges. Style: expressionist, almost cubist violence. Dominant sense of collision and rupture throughout the frame.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-27T06:05:36.360814+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-27T06:05:36.360831+00:00"
+    }
+  ]
+}
