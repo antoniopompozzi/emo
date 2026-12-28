@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-28",
+  "concept": "A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.",
+  "explanation": "Today's headlines oscillate between technological power plays (AI chip export wars, Nvidia scandal), military escalations (Ukraine, Hezbollah, potential Cuba intervention), and cascading natural disasters (heatwaves, avalanches, concert crush). The image captures this sense of systems—political, technological, natural—simultaneously breaking down and colliding. The falling grid represents infrastructure and control structures fragmenting under pressure from multiple directions at once.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}

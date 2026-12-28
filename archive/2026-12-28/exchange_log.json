@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 4,
+      "timestamp": "2026-12-28T06:04:45.022492+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Trump says he will not sign bill that puts tight limits on AI chip exports: Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.\n- Singapore becomes first country to charge Megaspeed in Nvidia chip scandal: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.\n- Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles: Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.\n- Serbia's student-led movement declares victory in presidential election: Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.\n- Organisers detained after 21 die at Tiakola concert crush in Cameroon: Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.\n- El Niño-linked heatwave in Bolivia kills 13, president says: President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.\n- Record Himalayan snow and rain raises threat of avalanches and landslides: At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.\n- US ambassador says Cuba's regime is 'shaky' as military activity draws attention: UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.\n- Historic Paris BHV department store closes after 170 years: The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.\n- Two women killed by intercepted Houthi missile debris in Riyadh, officials say: The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.\n- Astronauts complete six-hour spacewalk to fix faulty pump on ISS: Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.\n- 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession: The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "response": "```json\n{\n  \"concept\": \"A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.\",\n  \"explanation\": \"Today's headlines oscillate between technological power plays (AI chip export wars, Nvidia scandal), military escalations (Ukraine, Hezbollah, potential Cuba intervention), and cascading natural disasters (heatwaves, avalanches, concert crush). The image captures this sense of systems—political, technological, natural—simultaneously breaking down and colliding. The falling grid represents infrastructure and control structures fragmenting under pressure from multiple directions at once.\",\n  \"emotion\": \"fear\"\n}\n```",
+      "timestamp": "2026-12-28T06:04:48.466278+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-28T06:04:49.673183+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-28T06:05:00.274830+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-28T06:05:20.833731+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A vast grid of concrete blocks and digital circuit patterns fragmenting and cascading downward like an avalanche, with sections lighting up in warning amber and red. Silhouettes of people are caught mid-fall within the grid structure. The composition is dominated by sharp geometric forms breaking apart, with thick bold lines creating the illusion of collapse. Dark stormy sky above, technological elements (chips, circuit traces) mixed with natural disaster imagery (snow, rocks). Heavy pixelated aesthetic with stark shadows and high contrast.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-28T06:05:51.893796+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-28T06:05:51.893812+00:00"
+    }
+  ]
+}
