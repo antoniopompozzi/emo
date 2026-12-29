@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-29",
+  "concept": "A dark, minimalist composition showing a chess board mid-game viewed from above, with half the pieces knocked over or missing, casting long shadows. The remaining pieces are rendered in stark, contrasting tones against an empty board. The perspective is slightly tilted, suggesting instability. The style is graphic and geometric, favoring silhouettes and negative space over detail.",
+  "explanation": "Today's headlines reveal a world where major powers are making calculated moves with unpredictable consequences—military strikes justified ambiguously, diplomatic gambles failing, territorial violations explained away as technical errors, and humanitarian crises escalating. The chess metaphor captures the sense of strategic maneuvering, miscalculation, and the collateral damage when pieces fall. The overturned board suggests games spiraling beyond anyone's full control, while one human story of compassion offers a momentary counterpoint to the overwhelming geopolitical turbulence.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why has the US launched an attack on Cuba?",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}
