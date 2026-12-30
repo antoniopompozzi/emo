@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-30",
+  "concept": "A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.",
+  "explanation": "Today's headlines cascade across multiple crises: geopolitical fracture (US-Cuba strike alienating Europe), environmental instability (record volcanic activity, severe storms), digital vulnerability (Google hack), and spiritual/personal searches for meaning amid chaos (the Dalai Lama's recognition, Philomena Lee's legacy, the Pope's small mercy). Rather than depict any single event, I've chosen to visualize the year's dominant undercurrent—a sense of simultaneous systemic breakdown across natural, political, and technological domains, with ordinary people caught in the middle trying to understand what comes next.",
+  "emotion": "fear",
+  "emotion_color": "#9649b7",
+  "emotion_base_color": "#5b2c6f",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}

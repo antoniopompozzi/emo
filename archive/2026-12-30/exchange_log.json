@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 11,
+      "timestamp": "2026-12-30T06:04:15.158688+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN: The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.\n- Cuba backlash puts distance between US and European allies: The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.\n- Cubans tell of anxiety and fears over what could follow US strikes: The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.\n- Google says cutting-edge AI code stolen in Christmas hack: The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\n- Adoption rights campaigner Philomena Lee dies: Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.\n- The end of the world? Why some experts are worried - and others aren't: 2026 saw apocalyptic predictions about the end of the world. What are the real threats?\n- Four dead after storms in US northeast as West Coast braces for severe weather: After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.\n- Eleven-year-old becomes Mongolia's top Buddhist leader: The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.\n- One dead and five injured after California Sikh temple shooting: Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.\n- Pope welcomes Chow Chow puppy Max to Vatican: The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.\n- Ukrainian pilot among four killed in plane crash near Nigerian airport: One survivor was recovered after the plane came down on Monday, authorities say.\n- Hawaii volcano breaks record with 59th eruption since 2024: Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "response": "```json\n{\n  \"concept\": \"A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.\",\n  \"explanation\": \"Today's headlines cascade across multiple crises: geopolitical fracture (US-Cuba strike alienating Europe), environmental instability (record volcanic activity, severe storms), digital vulnerability (Google hack), and spiritual/personal searches for meaning amid chaos (the Dalai Lama's recognition, Philomena Lee's legacy, the Pope's small mercy). Rather than depict any single event, I've chosen to visualize the year's dominant undercurrent—a sense of simultaneous systemic breakdown across natural, political, and technological domains, with ordinary people caught in the middle trying to understand what comes next.\",\n  \"emotion\": \"fear\"\n}\n```",
+      "timestamp": "2026-12-30T06:04:18.954429+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-30T06:04:21.115380+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-30T06:04:32.483367+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-30T06:04:52.625051+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A fractured globe split down the middle, one half engulfed in volcanic lava and flame, the other half drowning in dark water and storm clouds. Above, a network of glowing red lines criss-crossing like spreading cracks or circuit pathways, symbolizing both geopolitical fracture and digital breach. A single small figure stands at the center point of the split, dwarfed and uncertain. Bold dramatic lighting with deep shadows. Apocalyptic but composed, like watching systemic collapse in real time.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-30T06:05:23.726680+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2026-12-30T06:05:23.726697+00:00"
+    }
+  ]
+}
