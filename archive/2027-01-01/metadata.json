@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "concept": "A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.",
+  "explanation": "While today's headlines span economic disruption, political tension, and various human tragedies, the Kashmir avalanche stands out as the purest manifestation of helplessness and loss. The image of bodies difficult to recover, of an entire village buried, of nature's indifference to human life—this cuts through the political noise and manufactured crises. The avalanche is both literal and metaphorical for the day: an unstoppable force, impossible to negotiate with, leaving only grief in its wake.",
+  "emotion": "sadness",
+  "emotion_color": "#3d7acc",
+  "emotion_base_color": "#2e5c9a",
+  "concept_used_fallback": false,
+  "image_used_fallback": true,
+  "headlines": [
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "render_params": {
+    "grid_size": 96,
+    "gray_levels": 10,
+    "px_per_cell": 10,
+    "tone_curve_gamma": 0.7
+  },
+  "image_provider_params": {
+    "provider": "openai",
+    "model": "gpt-image-1.5",
+    "quality": "medium",
+    "size": "1024x1024"
+  },
+  "claude_model": "claude-haiku-4-5-20251001"
+}

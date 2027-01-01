@@ -1,0 +1,61 @@
+{
+  "news": [
+    {
+      "source": "bbc_world",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "item_count": 12,
+      "skipped_duplicates": 12,
+      "timestamp": "2027-01-01T06:03:51.369796+00:00"
+    }
+  ],
+  "claude": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "request": "Today's international headlines:\n- At least 60 dead after avalanche buries Kashmir village: The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.\n- Trump raises US auto tariffs on Canada in trade war escalation: Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.\n- 'The toughest year for Cubans' - BBC reports from Havana: The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.\n- Trump says US working to get stranded Americans out of Cuba: The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.\n- Tornado hits LA as powerful storm upends California New Year celebrations: Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.\n- Actor Kiefer Sutherland facing charges in alleged assault on Uber driver: Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.\n- Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes: Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.\n- Actor sues over Grand Theft Auto 6 character's resemblance to him: George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.\n- Tour bus crashes in Turkey, killing 23 and injuring 25: The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.\n- UK woman trafficked to Epstein ranch, New Mexico investigation alleges: The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.\n- Former Liberia vice-president ordered back to prison over drug charges: Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026\n- Nigerian singer surrenders to police after concert no-show sparks deadly rampage: There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "response": "```json\n{\n  \"concept\": \"A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.\",\n  \"explanation\": \"While today's headlines span economic disruption, political tension, and various human tragedies, the Kashmir avalanche stands out as the purest manifestation of helplessness and loss. The image of bodies difficult to recover, of an entire village buried, of nature's indifference to human life—this cuts through the political noise and manufactured crises. The avalanche is both literal and metaphorical for the day: an unstoppable force, impossible to negotiate with, leaving only grief in its wake.\",\n  \"emotion\": \"sadness\"\n}\n```",
+      "timestamp": "2027-01-01T06:03:54.707576+00:00"
+    }
+  ],
+  "image_provider": [
+    {
+      "provider": "openai",
+      "attempt": 1,
+      "status": "error",
+      "prompt": "A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2027-01-01T06:03:55.955495+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 2,
+      "status": "error",
+      "prompt": "A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2027-01-01T06:04:06.753251+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 3,
+      "status": "error",
+      "prompt": "A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2027-01-01T06:04:27.313966+00:00"
+    },
+    {
+      "provider": "openai",
+      "attempt": 4,
+      "status": "error",
+      "prompt": "A massive wall of white snow and ice descending at a violent angle, burying a small cluster of buildings and figures below in shadow. The composition is divided diagonally, with the crushing weight of the avalanche dominating the upper two-thirds and human scale destruction in the lower third. Dark silhouettes of people and structures trapped beneath. Storm clouds roil overhead. Painted in a naturalistic but expressionistic style, emphasizing the raw force of nature overwhelming human fragility. High contrast between the white/grey avalanche and dark earth and sky.",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2027-01-01T06:04:57.877077+00:00"
+    },
+    {
+      "provider": "openai",
+      "status": "fallback_used",
+      "error": "Error code: 400 - {'error': {'message': \"The model 'gpt-image-1.5' does not exist.\", 'type': 'image_generation_user_error', 'param': 'model', 'code': 'invalid_value'}}",
+      "timestamp": "2027-01-01T06:04:57.877091+00:00"
+    }
+  ]
+}
